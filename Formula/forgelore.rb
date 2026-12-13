@@ -5,23 +5,23 @@ class Forgelore < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/forgeprint/forgelore/releases/download/v0.3.1/forgelore_darwin_arm64"
-      sha256 "d82343dcae366372426a73a6c87d95edd22ae00ddc8d782c40c3ece4369eaa00"
+      url "https://github.com/forgeprint/forgelore/releases/download/v0.3.2/forgelore_darwin_arm64"
+      sha256 "03d0e6cc61a72ddcfa38f86076827b443b84fedeed04154ea0f0ef069fea0115"
     end
     on_intel do
-      url "https://github.com/forgeprint/forgelore/releases/download/v0.3.1/forgelore_darwin_amd64"
-      sha256 "ed3eedf69eac6546976779828ba94de43f1f0fcdebc533c486d84e9362632832"
+      url "https://github.com/forgeprint/forgelore/releases/download/v0.3.2/forgelore_darwin_amd64"
+      sha256 "59998d23f7ee908e940d9d2c89ab5aecc84721c19b96204f76b20836b78d4f50"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/forgeprint/forgelore/releases/download/v0.3.1/forgelore_linux_arm64"
-      sha256 "fb5b1cbfca2a582196ad6730e61d4aabe6c86d57873e5564cfdb8d8abb75e2a6"
+      url "https://github.com/forgeprint/forgelore/releases/download/v0.3.2/forgelore_linux_arm64"
+      sha256 "194154aefa66a097452cb99b2678b76eb183e33d30c5d6a313937e5f5ca4c751"
     end
     on_intel do
-      url "https://github.com/forgeprint/forgelore/releases/download/v0.3.1/forgelore_linux_amd64"
-      sha256 "0ee6ef46211b44e2795113ca76c17f3d1313f50d10d13a3245475d2172baa6e0"
+      url "https://github.com/forgeprint/forgelore/releases/download/v0.3.2/forgelore_linux_amd64"
+      sha256 "d4661fe58da214e56868a35a54a1b53e804fb5287076b3e0b909be5ffa149261"
     end
   end
 

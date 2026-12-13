@@ -1,7 +1,6 @@
 class Forgelore < Formula
   desc "Local-first, team-shared memory for coding agents"
   homepage "https://github.com/forgeprint/forgelore"
-  version "0.3.1"
   license "Apache-2.0"
 
   on_macos do
